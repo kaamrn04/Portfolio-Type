@@ -1,0 +1,85 @@
+<div class="diagnosis-container">
+  <h1 class="page-title">恐竜タイプ診断</h1>
+  <p class="page-subtitle">直感で選んでみよう！</p>
+
+<%= form_with url: result_types_path,
+              method: :post,
+              data: { turbo: false } do |f| %>
+    <div class="question-card">
+      <h3 class="q-number">Q1. 週末の過ごし方は？</h3>
+      <div class="radio-group">
+        <label class="radio-label">
+          <%= f.radio_button :q1, 'rex' %> 活発にスポーツや旅行！
+        </label>
+        <label class="radio-label">
+          <%= f.radio_button :q1, 'tricera' %> のんびり読書やガーデニング
+        </label>
+        <label class="radio-label">
+          <%= f.radio_button :q1, 'ptera' %> 景色のいい場所へドライブ
+        </label>
+      </div>
+    </div>
+
+    <div class="question-card">
+      <h3 class="q-number">Q2. 好きな食べ物のタイプは？</h3>
+      <div class="radio-group">
+        <label class="radio-label">
+          <%= f.radio_button :q2, 'rex' %> がっつり肉料理！
+        </label>
+        <label class="radio-label">
+          <%= f.radio_button :q2, 'tricera' %> 新鮮なサラダやフルーツ
+        </label>
+        <label class="radio-label">
+          <%= f.radio_button :q2, 'ptera' %> 手軽に食べられるサンドイッチ
+        </label>
+      </div>
+    </div>
+    <div class="question-card">
+      <h3 class="q-number">Q3. 困っている人がいたらどうする？</h3>
+     <div class="radio-group">
+      <label class="radio-label">
+       <%= f.radio_button :q3, 'rex' %> すぐに助けにいく！頼られたい
+      </label>
+      <label class="radio-label">
+       <%= f.radio_button :q3, 'tricera' %> そっと寄り添って話を聞く
+      </label>
+      <label class="radio-label">
+       <%= f.radio_button :q3, 'ptera' %> 状況を上から客観的に判断する
+      </label>
+      </div>
+    </div>
+    <div class="question-card">
+      <h3 class="q-number">Q4. グループでの立ち位置は？</h3>
+      <div class="radio-group">
+       <label class="radio-label">
+        <%= f.radio_button :q4, 'rex' %> チームを引っ張るリーダー
+      </label>
+      <label class="radio-label">
+        <%= f.radio_button :q4, 'tricera' %> 守備範囲の広い、縁の下の力持ち
+      </label>
+      <label class="radio-label">
+        <%= f.radio_button :q4, 'ptera' %> どこにでも現れるムードメーカー
+      </label>
+      </div>
+    </div>
+    <div class="question-card">
+      <h3 class="q-number">Q5. 新しいことを始めるときは？</h3>
+      <div class="radio-group">
+       <label class="radio-label">
+        <%= f.radio_button :q5, 'rex' %> とりあえず挑戦！結果がすべて
+      </label>
+      <label class="radio-label">
+        <%= f.radio_button :q5, 'tricera' %> じっくり準備して慎重に進める
+      </label>
+      <label class="radio-label">
+        <%= f.radio_button :q5, 'ptera' %> 直感で「楽しそう！」と思ったら即行動
+      </label>
+      </div>
+    </div>
+
+    <div class="submit-section">
+      <%= f.submit "診断結果を見る！", class: "diagnosis-submit-btn" %>
+    </div>
+
+  <% end %>
+</div>

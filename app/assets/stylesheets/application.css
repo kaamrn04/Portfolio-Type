@@ -13,3 +13,143 @@
  *= require_tree .
  *= require_self
  */
+ h1 {
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: #FF8A8A; /* 優しいレッド */
+  margin-bottom: 20px;
+  letter-spacing: 0.1em;
+  text-shadow: 3px 3px 0 #fff, 4px 4px 0 rgba(0,0,0,0.05);
+  font-family: 'Mochiy Pop One', sans-serif;}
+.container{
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+ .start-button {
+  display: inline-block;
+  background: linear-gradient(135deg, #FFB347 0%, #FF8A8A 100%);
+  color: white !important;
+  text-decoration: none;
+  font-size: 1.4rem;
+  font-weight: 800;
+  padding: 18px 45px;
+  border-radius: 50px;
+  box-shadow: 0 8px 0 #D16A6A; /* ボタンの厚み */
+  transition: all 0.2s ease;
+  position: relative;
+  top: 0;
+}
+
+.start-button:hover {
+  top: 3px;
+  box-shadow: 0 5px 0 #D16A6A;
+  opacity: 0.95;
+}
+
+.main-image {
+  max-width: 300px; /* お好みのサイズに */
+  height: auto;
+  margin: 20px 0;
+}
+
+.diagnosis-container{
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.diagnosis-submit-btn{
+  display: inline-block;
+  background: linear-gradient(135deg, #FFB347 0%, #FF8A8A 100%);
+  color: white !important;
+  text-decoration: none;
+  font-size: 1.4rem;
+  font-weight: 800;
+  padding: 18px 45px;
+  border-radius: 50px;
+  box-shadow: 0 8px 0 #D16A6A; /* ボタンの厚み */
+  transition: all 0.2s ease;
+  position: relative;
+  top: 0;
+  border: none;
+}
+
+
+/* 質問カードごとの設定 */
+.question-card {
+  text-align: left;    
+  margin-bottom: 40px; 
+  padding-left: 10%;
+  }
+
+.q-number {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+  border-left: 5px solid #F3AD77;
+  padding-left: 10px;
+  color:#F09865;
+}
+
+.radio-group {
+  display: flex;
+  flex-direction: column; 
+  gap: 10px;             
+}
+
+.radio-label {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+/* カードの共通設定 */
+.result-card {
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  border: 4px solid; /* 枠線の太さを指定。色は各クラスで指定します */
+}
+
+/* ティラノサウルス (rex) */
+.rex .result-card {
+  background-color: #F09797; 
+  border-color: #F09797;     
+  color: #fff;              
+}
+
+/* トリケラトプス (tricera) */
+.tricera .result-card {
+  background-color: #CDEBAE; 
+  border-color: #CDEBAE;     
+  color: #333;             
+}
+
+/* プテラノドン (ptera) */
+.ptera .result-card {
+  background-color: #8CACD1; 
+  border-color: #8CACD1;     
+  color: #fff;               
+}
+.rex .dinosaur-name, .ptera .dinosaur-name {
+  color: #fff;
+}
+
+
+.retry-button {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 10px 20px;
+  background-color: #EEE6C6;
+  color: #333;
+  text-decoration: none;
+  border-radius: 50px;
+  border: 1px solid #EEE6C6;
+}
